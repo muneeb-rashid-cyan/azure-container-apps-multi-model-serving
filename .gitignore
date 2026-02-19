@@ -1,0 +1,15 @@
+# Create .gitignore in project root
+@"
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+*.joblib
+model_meta.json
+data/
+.pytest_cache/
+dist/
+build/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
